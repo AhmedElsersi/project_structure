@@ -7,7 +7,7 @@
 //         as `version+build` isolated LTR so it reads correctly in Arabic (new).
 // See docs/WIDGETS.md#screens.
 import 'package:easy_localization/easy_localization.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../core/localization/generated/locale_keys.g.dart';
 import '../../core/services/app_info_service.dart';

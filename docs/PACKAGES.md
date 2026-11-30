@@ -4,7 +4,7 @@ Every dependency of `flutter_template/pubspec.yaml` with its exact constraint, i
 chosen, and which in-scope source projects used it. Then the packages that were **rejected**, and
 the **opt-in** packages for the recipes.
 
-Toolchain: Flutter **3.44** / Dart **^3.12.0** (pinned to `3.44.0` in CI). `pubspec.lock` is
+Toolchain: Flutter **3.50** / Dart **^3.12.0** (pinned to `3.50.1` in CI). `pubspec.lock` is
 committed (this is an app).
 
 Policy:
@@ -22,6 +22,8 @@ Policy:
 |---|---|---|---|---|
 | `flutter` | sdk | | | all |
 | `flutter_localizations` | sdk | Material/Cupertino localizations (ar, en) | Required for RTL widgets and date pickers | all |
+| `material_ui` | `^1.2.0` | Material widgets and `ThemeData` (`package:material_ui/material_ui.dart`) | Material left the SDK: `package:flutter/material.dart` is deprecated since Flutter 3.47 | all (as `package:flutter/material.dart` before 3.47) |
+| `cupertino_ui` | `^1.0.2` | `CupertinoPageTransitionsBuilder` in `app_theme.dart` | Cupertino left the SDK with Material: `package:flutter/cupertino.dart` is deprecated since Flutter 3.47 | — |
 | `flutter_bloc` | `^9.1.1` | `Cubit`, `BlocProvider`, `BlocBuilder`/`Listener`/`Consumer` | The state library of all 12 apps (decision C3) | all 12 |
 | `equatable` | `^3.0.0` | Value equality for states, failures, config | No codegen; works with `bloc_test` | baytna, brgr, tebbr, chinaparts ×2, corsa ×2, instaops, lexa ×2, markspulse (all on ^2.x) |
 | `get_it` | `^9.3.0` | DI container (`getIt`) | Manual, no codegen, familiar (decision C4) | baytna, brgr, tebbr, chinaparts ×2, corsa ×2, instaops, petrobe |
@@ -35,7 +37,7 @@ Policy:
 | `skeletonizer` | `^3.0.0` | `AppSkeleton`, `SkeletonList` | Skeleton of the **real** widget, with no hand-drawn bones (decision C8) | brgr, tebbr, chinaparts ×2, corsa ×2, instaops |
 | `image_picker` | `^1.2.4` | `ImagePickerService` | Official plugin; Android photo picker without a storage permission | baytna, brgr, tebbr, chinaparts ×2, corsa ×2, instaops, markspulse, petrobe |
 | `flutter_image_compress` | `^2.5.1` | `FlutterImageCompressor` (size tiers) | Native JPEG re-encode, EXIF stripped | baytna, brgr, tebbr, chinaparts-seller, corsa ×2, instaops |
-| `permission_handler` | `^12.0.1` | `PermissionHandlerService` | One API for every runtime permission; compile-time iOS macros. Pinned to 12: v13 requires Android compileSdk 37, while Flutter 3.44's default is 36 (upgrade together with `compileSdk`) | brgr, tebbr, chinaparts ×2, corsa ×2, instaops, petrobe |
+| `permission_handler` | `^12.0.1` | `PermissionHandlerService` | One API for every runtime permission; compile-time iOS macros. Pinned to 12: v13 requires Android compileSdk 37, while Flutter's default is still 36 (3.50) (upgrade together with `compileSdk`) | brgr, tebbr, chinaparts ×2, corsa ×2, instaops, petrobe |
 | `url_launcher` | `^6.3.3` | `UrlService` | Official; `inAppBrowserView` mode | all 12 |
 | `package_info_plus` | `^10.2.2` | `AppInfoService` (version, build, request headers) | Build number for the update gate | baytna, brgr, tebbr, chinaparts ×2, corsa ×2, instaops, lexa ×2 |
 | `talker` | `^5.2.0` | `AppLogger` backend | Leveled, structured, debug-only | brgr, tebbr, chinaparts ×2, corsa ×2, instaops, petrobe |
@@ -49,6 +51,7 @@ Policy:
 | `flutter_lints` | `^6.0.0` | Base lint set, extended by the strict `analysis_options.yaml` (markspulse rules) | all 12 |
 | `bloc_test` | `^10.0.0` | `blocTest` for cubits | baytna, chinaparts-customer, corsa-customer, lexa ×2 |
 | `mocktail` | `^1.0.5` | Fakes and mocks without codegen | baytna, chinaparts-customer, corsa-customer, lexa ×2 |
+| `shared_preferences_platform_interface` | `^2.4.2` | In-memory `SharedPreferencesAsync` platform for the `KeyValueStore` tests (was an undeclared transitive import) | — |
 
 ## Rejected or removed
 

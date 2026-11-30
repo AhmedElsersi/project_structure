@@ -2,8 +2,8 @@
 //
 // Source: new (tests for lib/shared/widgets/buttons/app_button.dart).
 import 'package:app_template/shared/widgets/buttons/app_button.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../helpers/pump_app.dart';
 

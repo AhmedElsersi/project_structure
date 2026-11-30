@@ -4,7 +4,7 @@ A reusable **Flutter starter template**, extracted from twelve production apps, 
 documentation, rules and Claude Code commands to start new projects from it and keep them
 consistent.
 
-- `flutter_template/` is a runnable app (package `app_template`, Flutter 3.44 / Dart 3.12). It
+- `flutter_template/` is a runnable app (package `app_template`, Flutter 3.50 / Dart 3.12). It
   builds, analyses and tests with **no backend and no accounts**: a mock backend serves the sample
   feature.
 - `docs/` explains what is in the template, how it fits together, and why each piece was chosen.

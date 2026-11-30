@@ -5,7 +5,7 @@
 // Replace FlutterLogo with the client's logo asset (keep it text-free so it
 // never needs translating).
 // See docs/WIDGETS.md#screens.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../core/theme/app_spacing.dart';
 

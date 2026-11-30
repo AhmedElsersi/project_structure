@@ -4,7 +4,7 @@
 // Source: baytna lib/app/theme/app_colors.dart (single token file; semantic
 //         colours separate from brand), markspulse lib/core/theme/palette.dart.
 // Replace the placeholder values with the client's brand when starting a project.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 abstract final class AppColors {
   /// {{BRAND_PRIMARY}} — seed of the Material 3 colour scheme.

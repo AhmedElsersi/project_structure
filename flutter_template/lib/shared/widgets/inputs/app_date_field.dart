@@ -9,7 +9,7 @@
 //         errors work like every other input (new).
 // See docs/WIDGETS.md#inputs.
 import 'package:easy_localization/easy_localization.dart' hide TextDirection;
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../core/localization/generated/locale_keys.g.dart';
 

@@ -26,7 +26,7 @@ jobs:
         with:
           # Pinned: a floating stable can break `pub get` on an unchanged commit.
           # Move together with the version in README / docs.
-          flutter-version: '3.44.0'
+          flutter-version: '3.50.1'
           channel: stable
           cache: true
 

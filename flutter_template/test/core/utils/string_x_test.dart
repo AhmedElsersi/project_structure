@@ -1,8 +1,8 @@
 // Tests for lib/core/extensions/string_x.dart and context_x.dart. Source: new
 import 'package:app_template/core/extensions/context_x.dart';
 import 'package:app_template/core/extensions/string_x.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() {
   group('StringX', () {

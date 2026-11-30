@@ -8,8 +8,8 @@ import 'dart:math' as math;
 
 import 'package:app_template/core/theme/app_palette.dart';
 import 'package:app_template/core/theme/app_theme.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// WCAG 2.x relative luminance of an opaque colour.
 double _luminance(Color c) {

@@ -9,7 +9,7 @@
 //         "Dr" skipped; initials excluded from semantics because the name is
 //         usually next to it).
 // See docs/WIDGETS.md#display.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../media/app_network_image.dart';
 

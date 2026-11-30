@@ -6,7 +6,7 @@
 // Merged: the template's AppPalette.toneColors(StatusTone) (baytna /
 //         markspulse semantic palette) instead of the source's ColorScheme map.
 // See docs/WIDGETS.md#display.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../core/theme/app_palette.dart';
 import '../../../core/theme/app_spacing.dart';

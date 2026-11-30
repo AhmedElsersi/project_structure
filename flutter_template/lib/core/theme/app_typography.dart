@@ -7,7 +7,7 @@
 // Responsive: sizes grow slightly on tablets (see [scaleFor]) instead of
 // screenutil's `.sp`; the user's system font setting is damped separately
 // (app_text_scale.dart).
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../responsive/breakpoints.dart';
 

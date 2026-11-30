@@ -10,7 +10,7 @@
 //         book-posture hinge) — new; themed Material NavigationBar instead of
 //         the source's custom curved bar.
 // See docs/WIDGETS.md#layout.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../core/responsive/breakpoints.dart';
 import '../../../core/responsive/display_features.dart';

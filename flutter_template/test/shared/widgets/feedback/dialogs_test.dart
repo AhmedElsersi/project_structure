@@ -6,8 +6,8 @@ import 'package:app_template/shared/widgets/feedback/app_bottom_sheet.dart';
 import 'package:app_template/shared/widgets/feedback/confirm_dialog.dart';
 import 'package:app_template/shared/widgets/feedback/loading_overlay.dart';
 import 'package:app_template/shared/widgets/feedback/typed_confirm_dialog.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../helpers/pump_app.dart';
 

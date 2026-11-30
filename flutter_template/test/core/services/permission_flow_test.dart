@@ -4,8 +4,8 @@ import 'dart:async';
 
 import 'package:app_template/core/services/permission_service.dart';
 import 'package:app_template/shared/widgets/permissions/permission_flow.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'support/l10n_app.dart';
 

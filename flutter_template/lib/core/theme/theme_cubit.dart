@@ -4,8 +4,8 @@
 // Source: baytna lib/app/theme/theme_cubit.dart (persisted ThemeMode, defaults
 //         to system), lexa-control lib/core/theme/theme_cubit.dart (loaded
 //         before runApp).
-import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../storage/key_value_store.dart';
 import '../storage/storage_keys.dart';

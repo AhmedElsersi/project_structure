@@ -7,7 +7,7 @@
 //         under the field, null onChanged disables); items from a plain list +
 //         label function so every item ellipsizes the same way (new).
 // See docs/WIDGETS.md#inputs.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A labelled choice from a short, known list.
 ///

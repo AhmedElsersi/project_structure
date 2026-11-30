@@ -5,8 +5,8 @@
 import 'package:app_template/core/errors/failure.dart';
 import 'package:app_template/core/theme/app_palette.dart';
 import 'package:app_template/shared/widgets/feedback/app_snackbar.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../helpers/pump_app.dart';
 

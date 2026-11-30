@@ -5,7 +5,7 @@
 //         (isRtl, hideKeyboard).
 // Responsive helpers live in core/responsive/breakpoints.dart and the semantic
 // palette in core/theme/app_palette.dart (`context.palette`).
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 extension ContextX on BuildContext {
   ThemeData get theme => Theme.of(this);

@@ -8,8 +8,8 @@
 //         chinaparts-seller app_bottom_sheet.dart (640 sheet cap);
 //         lexa-control theme.dart (type scale per breakpoint).
 // See docs/CONVENTIONS.md#theming.
-import 'package:flutter/cupertino.dart' show CupertinoPageTransitionsBuilder;
-import 'package:flutter/material.dart';
+import 'package:cupertino_ui/cupertino_ui.dart' show CupertinoPageTransitionsBuilder;
+import 'package:material_ui/material_ui.dart';
 
 import '../responsive/breakpoints.dart';
 import 'app_colors.dart';

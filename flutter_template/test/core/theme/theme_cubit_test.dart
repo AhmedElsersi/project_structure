@@ -5,8 +5,8 @@ import 'package:app_template/core/storage/key_value_store.dart';
 import 'package:app_template/core/storage/storage_keys.dart';
 import 'package:app_template/core/theme/app_motion.dart';
 import 'package:app_template/core/theme/theme_cubit.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() {
   group('ThemeCubit', () {

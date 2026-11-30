@@ -8,7 +8,7 @@
 //         progress bar under the app bar while an action is in flight; the
 //         Material AppBar from the theme, never a custom title row).
 // See docs/WIDGETS.md#layout.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../core/responsive/breakpoints.dart';
 import '../../../core/theme/app_spacing.dart';

@@ -7,7 +7,7 @@
 //         gate sits above the Navigator, so a dialog has nowhere to go);
 //         corsa-customer ForceUpdateScreen (server message overrides).
 import 'package:easy_localization/easy_localization.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../core/localization/generated/locale_keys.g.dart';
 import 'gate_layout.dart';

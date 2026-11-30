@@ -9,14 +9,15 @@
 //   await pumpApp(tester, const MyWidget(), locale: const Locale('en'), size: kLayoutMatrix['tablet']!);
 //   await pumpApp(tester, const LoadingThing(), settle: false); // infinite animations
 import 'package:app_template/core/localization/app_languages.dart';
+import 'package:app_template/core/localization/app_localization_delegates.dart';
 import 'package:app_template/core/responsive/app_text_scale.dart';
 import 'package:app_template/core/responsive/breakpoints.dart';
 import 'package:app_template/core/theme/app_theme.dart';
 import 'package:easy_localization/easy_localization.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// Window sizes every layout should survive (logical pixels).
@@ -79,7 +80,7 @@ Future<void> pumpApp(
     themeMode: themeMode,
     locale: context.locale,
     supportedLocales: context.supportedLocales,
-    localizationsDelegates: context.localizationDelegates,
+    localizationsDelegates: context.appLocalizationDelegates,
     builder: builder,
     home: wrapInScaffold ? Scaffold(body: child) : child,
   ),
@@ -113,7 +114,7 @@ Future<void> pumpRouterApp(
       themeMode: themeMode,
       locale: context.locale,
       supportedLocales: context.supportedLocales,
-      localizationsDelegates: context.localizationDelegates,
+      localizationsDelegates: context.appLocalizationDelegates,
       builder: builder,
       routerConfig: router,
     ),

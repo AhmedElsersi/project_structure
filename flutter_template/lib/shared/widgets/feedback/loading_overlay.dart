@@ -11,7 +11,7 @@
 // only when the whole screen must be blocked.
 // See docs/WIDGETS.md#feedback.
 import 'package:easy_localization/easy_localization.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../core/localization/generated/locale_keys.g.dart';
 import '../../../core/theme/app_spacing.dart';

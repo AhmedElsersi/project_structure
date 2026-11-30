@@ -7,8 +7,8 @@ import 'package:app_template/shared/widgets/states/data_state_builder.dart';
 import 'package:app_template/shared/widgets/states/empty_view.dart';
 import 'package:app_template/shared/widgets/states/error_view.dart';
 import 'package:app_template/shared/widgets/states/loading_view.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../helpers/pump_app.dart';
 

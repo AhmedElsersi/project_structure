@@ -4,9 +4,9 @@
 import 'package:app_template/core/services/connectivity/connectivity_cubit.dart';
 import 'package:app_template/core/services/connectivity/connectivity_service.dart';
 import 'package:app_template/shared/widgets/states/offline_banner.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'support/l10n_app.dart';
 

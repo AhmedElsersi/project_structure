@@ -11,7 +11,7 @@
 //         (a blocking screen that sits above the whole app).
 // See docs/WIDGETS.md#screens.
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../core/responsive/app_text_scale.dart';
 import '../../core/theme/app_spacing.dart';

@@ -9,9 +9,9 @@
 // Rule: never pass objects through `state.extra` (the `extra as X` casts crash
 //       on deep links and restoration) — pass the id and load.
 // See docs/ARCHITECTURE.md#routing.
-import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../core/di/injector.dart';
 import 'presentation/managers/create_item_cubit.dart';

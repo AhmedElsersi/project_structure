@@ -13,10 +13,10 @@ import 'package:app_template/shared/screens/settings_screen.dart';
 import 'package:app_template/shared/screens/splash_screen.dart';
 import 'package:app_template/shared/widgets/layout/adaptive_navigation_shell.dart';
 import 'package:easy_localization/easy_localization.dart' hide TextDirection;
-import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../helpers/pump_app.dart';
 

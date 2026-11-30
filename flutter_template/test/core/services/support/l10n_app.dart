@@ -2,10 +2,11 @@
 //
 // Source: new (same loading pattern as test/core/errors/failure_l10n_test.dart:
 //         asset I/O runs outside the fake-async zone, then pumpAndSettle).
+import 'package:app_template/core/localization/app_localization_delegates.dart';
 import 'package:app_template/core/theme/app_theme.dart';
 import 'package:easy_localization/easy_localization.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// Call from `setUpAll`.
@@ -40,7 +41,7 @@ Future<void> pumpL10nApp(
             final app = MaterialApp(
               navigatorKey: navigatorKey,
               theme: AppTheme.light(),
-              localizationsDelegates: context.localizationDelegates,
+              localizationsDelegates: context.appLocalizationDelegates,
               supportedLocales: context.supportedLocales,
               locale: context.locale,
               builder: builder,

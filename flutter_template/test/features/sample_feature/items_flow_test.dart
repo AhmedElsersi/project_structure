@@ -14,9 +14,9 @@ import 'package:app_template/features/sample_feature/presentation/screens/create
 import 'package:app_template/features/sample_feature/presentation/screens/item_details_screen.dart';
 import 'package:app_template/features/sample_feature/presentation/widgets/item_tile.dart';
 import 'package:app_template/shared/widgets/buttons/app_button.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../helpers/pump_app.dart';
 import 'support/fake_items_repository.dart';

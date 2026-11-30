@@ -9,8 +9,8 @@ import 'package:app_template/shared/widgets/lists/paginated_list_view.dart';
 import 'package:app_template/shared/widgets/states/app_skeleton.dart';
 import 'package:app_template/shared/widgets/states/empty_view.dart';
 import 'package:app_template/shared/widgets/states/error_view.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../helpers/pump_app.dart';
 

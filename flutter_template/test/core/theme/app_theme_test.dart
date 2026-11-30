@@ -6,8 +6,8 @@ import 'package:app_template/core/theme/app_palette.dart';
 import 'package:app_template/core/theme/app_spacing.dart';
 import 'package:app_template/core/theme/app_theme.dart';
 import 'package:app_template/core/theme/app_typography.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 Map<String, TextStyle?> _slots(TextTheme t) => {
   'displayLarge': t.displayLarge,

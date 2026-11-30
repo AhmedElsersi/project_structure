@@ -17,9 +17,9 @@ import 'package:app_template/shared/widgets/app_gate/app_config_gate.dart';
 import 'package:app_template/shared/widgets/app_gate/force_update_view.dart';
 import 'package:app_template/shared/widgets/app_gate/maintenance_view.dart';
 import 'package:app_template/shared/widgets/app_gate/optional_update_sheet.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../services/support/l10n_app.dart';
 

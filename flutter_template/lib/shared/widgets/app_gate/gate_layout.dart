@@ -5,7 +5,7 @@
 //         (_GateScaffold: icon badge, headline, body, actions beneath).
 // Merged: corsa-customer system_config_gate.dart (badge + result view, max
 //         content width). Styles come from the theme only.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../core/responsive/breakpoints.dart';
 import '../../../core/theme/app_spacing.dart';

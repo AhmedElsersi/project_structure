@@ -6,8 +6,8 @@
 // Merged: the shared EmptyView layout + not_found.* texts (new).
 // See docs/WIDGETS.md#screens.
 import 'package:easy_localization/easy_localization.dart';
-import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../core/localization/generated/locale_keys.g.dart';
 import '../../core/router/app_routes.dart';

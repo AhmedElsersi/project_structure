@@ -192,6 +192,12 @@ Arabic is the start locale, so every layout is RTL-first.
 - `AppLanguages` is the one table: locale, native name («العربية»), direction, start and fallback
   locales, translations path. To add a language, add an entry there, add `<code>.json`, and add it to
   `CFBundleLocalizations` in `ios/Runner/Info.plist`.
+- Every `MaterialApp` (the app and test harnesses) uses
+  `localizationsDelegates: context.appLocalizationDelegates`
+  (`core/localization/app_localization_delegates.dart`), never easy_localization's
+  `context.localizationDelegates`. That getter lists the legacy `flutter_localizations` delegates,
+  which `package:material_ui` widgets don't find, so every Arabic screen fails with "A
+  MaterialLocalizations delegate that supports the ar locale was not found".
 - **No hardcoded user-facing text.** Use `LocaleKeys.feature_key.tr()`, with imports
   `package:easy_localization/easy_localization.dart` and
   `package:app_template/core/localization/generated/locale_keys.g.dart`. Shared widgets take
@@ -472,7 +478,7 @@ rest.
 
 - Branches: `main` (releasable) and `dev`. Feature branches merge through PRs. CI
   (`.github/workflows/ci.yml`) runs on pushes to `main`/`dev` and on every PR.
-- CI pins Flutter (`3.44.0`). Bump it in one PR, together with any code changes it needs.
+- CI pins Flutter (`3.50.1`). Bump it in one PR, together with any code changes it needs.
 - Commit messages are imperative and scoped: `items: map 422 errors to fields`.
 - **Never commit**: `.env*` (except `.env.example`), keystores (`*.jks`, `*.keystore`),
   `key.properties`, `*.p8`/`*.p12`/`*.pem`, `google-services.json`, `GoogleService-Info.plist`,

@@ -8,7 +8,7 @@
 //         real layout via the `loading` builder); typed on the template's
 //         DataState<T> instead of a per-feature bloc/state triple (new).
 // See docs/WIDGETS.md#states.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../core/presentation/data_state.dart';
 import 'empty_view.dart';

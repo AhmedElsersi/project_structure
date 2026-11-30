@@ -8,7 +8,7 @@
 // Merged: corsa-customer lib/core/utilities/widgets/app_main_card.dart AppMenuTile
 //         (danger tint for "Sign out" / "Delete account").
 // See docs/WIDGETS.md#lists.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../core/theme/app_spacing.dart';
 

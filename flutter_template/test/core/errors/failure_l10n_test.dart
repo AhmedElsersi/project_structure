@@ -5,9 +5,10 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:app_template/core/errors/failure.dart';
+import 'package:app_template/core/localization/app_localization_delegates.dart';
 import 'package:easy_localization/easy_localization.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 Map<String, dynamic> _errors(String lang) =>
@@ -28,7 +29,7 @@ Future<void> _loadTranslations(WidgetTester tester, Locale locale) async {
         // The delegate (and so Localization.instance) only loads inside an app.
         child: Builder(
           builder: (context) => MaterialApp(
-            localizationsDelegates: context.localizationDelegates,
+            localizationsDelegates: context.appLocalizationDelegates,
             supportedLocales: context.supportedLocales,
             locale: context.locale,
             home: const SizedBox.shrink(),

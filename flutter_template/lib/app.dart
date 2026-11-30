@@ -9,15 +9,16 @@
 //       rebuild); easy_localization's `locale` + delegates relocalize in place.
 // See docs/ARCHITECTURE.md#app-root.
 import 'package:easy_localization/easy_localization.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'app_router.dart';
 import 'core/app_config/app_config_cubit.dart';
 import 'core/config/app_env.dart';
 import 'core/di/injector.dart';
 import 'core/localization/app_languages.dart';
+import 'core/localization/app_localization_delegates.dart';
 import 'core/localization/generated/locale_keys.g.dart';
 import 'core/responsive/app_text_scale.dart';
 import 'core/responsive/breakpoints.dart';
@@ -87,7 +88,7 @@ class _AppState extends State<App> {
           themeMode: themeMode,
           locale: context.locale,
           supportedLocales: context.supportedLocales,
-          localizationsDelegates: context.localizationDelegates,
+          localizationsDelegates: context.appLocalizationDelegates,
           builder: (context, child) => AppTextScale.wrap(
             context,
             Theme(

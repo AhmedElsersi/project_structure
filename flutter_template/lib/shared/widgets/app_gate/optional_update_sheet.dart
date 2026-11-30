@@ -5,7 +5,7 @@
 // Merged: chinaparts-customer app_config_gate.dart (hosted by the root
 //         navigator's context because the gate sits above every Navigator).
 import 'package:easy_localization/easy_localization.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../core/localization/generated/locale_keys.g.dart';
 import '../../../core/theme/app_spacing.dart';

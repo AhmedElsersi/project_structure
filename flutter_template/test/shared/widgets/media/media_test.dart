@@ -8,9 +8,9 @@ import 'package:app_template/shared/widgets/media/app_network_image.dart';
 import 'package:app_template/shared/widgets/media/image_source_sheet.dart';
 import 'package:app_template/shared/widgets/media/image_viewer_screen.dart';
 import 'package:flutter/gestures.dart' show kDoubleTapMinTime;
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:image_picker/image_picker.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../helpers/pump_app.dart';
 

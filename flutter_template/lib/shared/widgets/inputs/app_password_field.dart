@@ -5,7 +5,7 @@
 // Merged: corsa-customer lib/core/utilities/widgets/text_form_fields/app_text_form_field.dart
 //         (autofillHints for password managers).
 // See docs/WIDGETS.md#inputs.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'app_text_field.dart';
 

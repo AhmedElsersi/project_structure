@@ -5,7 +5,7 @@
 //         and night), lexa-control lib/core/ui/widgets/status_pill.dart (StatTone
 //         container/on-container pairs), markspulse status_colors.dart.
 // Usage: `context.palette.success`, `context.palette.toneColors(StatusTone.warning)`.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'app_colors.dart';
 

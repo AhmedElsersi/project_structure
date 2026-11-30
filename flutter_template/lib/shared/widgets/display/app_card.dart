@@ -5,7 +5,7 @@
 // Merged: markspulse lib/core/widgets/cards/app_card.dart (InkWell inside the
 //         card so the ripple is clipped to its shape; no per-card colours).
 // See docs/WIDGETS.md#display.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../core/theme/app_spacing.dart';
 

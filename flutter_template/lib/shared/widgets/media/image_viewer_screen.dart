@@ -11,7 +11,7 @@
 //         theme instead of literal black/white; counter text localized (new).
 // See docs/WIDGETS.md#media.
 import 'package:easy_localization/easy_localization.dart' hide TextDirection;
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../core/localization/generated/locale_keys.g.dart';
 import '../../../core/responsive/breakpoints.dart';

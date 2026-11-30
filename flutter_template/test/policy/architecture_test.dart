@@ -19,6 +19,9 @@ import 'support/source_scan.dart';
 /// Packages the domain layer must not depend on.
 const _domainBannedPackages = [
   'package:flutter/',
+  // Material and Cupertino moved out of the SDK into these packages (Flutter 3.47+).
+  'package:material_ui/',
+  'package:cupertino_ui/',
   'package:dio/',
   'package:flutter_bloc/',
   'package:bloc/',
@@ -128,6 +131,12 @@ void main() {
       expect(rules('lib/features/a/x.dart', "import '../b/y.dart';"), ['feature a → feature b']);
       expect(rules('lib/features/a/domain/e.dart', "import 'package:flutter/material.dart';"), [
         'domain → package:flutter/',
+      ]);
+      expect(rules('lib/features/a/domain/e.dart', "import 'package:material_ui/material_ui.dart';"), [
+        'domain → package:material_ui/',
+      ]);
+      expect(rules('lib/features/a/domain/e.dart', "import 'package:cupertino_ui/cupertino_ui.dart';"), [
+        'domain → package:cupertino_ui/',
       ]);
       expect(rules('lib/features/a/domain/e.dart', "import 'package:dio/dio.dart';"), ['domain → package:dio/']);
       expect(rules('lib/features/a/domain/r.dart', "import '../data/m.dart';"), ['domain → data']);

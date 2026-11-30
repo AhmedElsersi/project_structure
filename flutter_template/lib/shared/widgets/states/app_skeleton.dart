@@ -6,7 +6,7 @@
 // Merged: chinaparts-seller idea of skeletonizing the REAL item widget over a
 //         mock model (pass `itemBuilder`); reduced motion → no shimmer (new).
 // See docs/WIDGETS.md#states.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:skeletonizer/skeletonizer.dart';
 
 import '../../../core/theme/app_spacing.dart';
